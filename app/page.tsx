@@ -4,23 +4,23 @@ import McpSearchAnimation from '@/components/McpSearchAnimation'
 const tools = [
   {
     name: 'get_passage',
-    desc: 'Fetch a specific verse or passage by natural language reference — "John 3:16", "Romans 8:1-4", "Psalm 23".',
+    desc: 'Fetch a verse, verse range, or whole chapter — John 3:16, Romans 8:1-4, Psalm 23.',
   },
   {
     name: 'get_chapter',
-    desc: 'Retrieve an entire chapter — "Genesis 1", "John 3", "Revelation 22".',
+    desc: 'Retrieve an entire chapter — Genesis 1, John 3, Revelation 22.',
   },
   {
     name: 'get_context',
-    desc: 'Return the verses surrounding a given reference — useful for reading a passage in context after a search hit.',
+    desc: 'Return the verses around a given verse, within its chapter — useful for reading a passage in context after a search hit.',
   },
   {
     name: 'search_bible',
-    desc: 'Full-text keyword search across the Bible — "love your enemies", "faith without works".',
+    desc: 'Keyword and phrase search across the Bible — "love your enemies", "faith without works". Matches whole words by default and can be limited to one book.',
   },
   {
     name: 'list_books',
-    desc: 'List all books of the Bible with chapter counts for any supported translation.',
+    desc: 'List all 66 books with their abbreviations and chapter counts.',
   },
 ]
 
@@ -80,6 +80,7 @@ export default function Home() {
       </main>
 
       <footer className={styles.footer}>
+        All scripture is the King James Version (public domain).<br />
         Copyright 2026 <a href="https://javanmiller.com" target="_blank" rel="noopener noreferrer">Javan Miller</a>. All Rights Reserved.
       </footer>
     </div>
